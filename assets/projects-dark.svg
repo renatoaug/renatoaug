@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 30" width="840" height="30" role="img" aria-label="Projects">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.a{animation:i .5s ease-out both}@keyframes i{from{opacity:0}}@media (prefers-reduced-motion:reduce){.a{animation:none}}</style>
+<path fill="#ff2f86" d="M0 8h11v11h-11z"/><text x="20" y="19" font-size="16" font-weight="700" fill="#f4f4fa" text-anchor="start">projects</text><text x="111.6" y="19" font-size="14" font-weight="400" fill="#9b9bab" text-anchor="start">ls ~/projects</text>
+</svg>
